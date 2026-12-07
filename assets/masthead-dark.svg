@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="215" viewBox="0 0 900 215" role="img">
+  <style>
+    .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <!-- Top & Bottom Drafting Rules + Registration Marks -->
+  <line x1="0" y1="8" x2="900" y2="8" stroke="#2B3340" stroke-width="1"/>
+  <line x1="0" y1="207" x2="900" y2="207" stroke="#2B3340" stroke-width="1"/>
+  <path d="M 4 8 L 12 8 M 8 4 L 8 12 M 888 8 L 896 8 M 892 4 L 892 12" stroke="#6E7681" stroke-width="1"/>
+  <path d="M 4 207 L 12 207 M 8 203 L 8 211 M 888 207 L 896 207 M 892 203 L 892 211" stroke="#6E7681" stroke-width="1"/>
+
+  <!-- Left Editorial Header -->
+  <rect x="8" y="40" width="7" height="7" fill="#D4A359"/>
+  <text x="23" y="47" class="mono" font-size="10.5" font-weight="500" letter-spacing="0.9" fill="#6E7681">31.4504° N, 73.1350° E  ·  FAISALABAD, PAKISTAN</text>
+
+  <text x="8" y="103" class="serif" font-size="44" font-weight="700" letter-spacing="-0.6" fill="#E6EDF3">Abdullah Sajid</text>
+
+  <text x="8" y="133" class="sans" font-size="15.5" font-weight="500" fill="#8B949E">AI &amp; ML Engineer — Computer Vision, LLM Systems &amp; Full-Stack Software</text>
+
+  <line x1="8" y1="154" x2="540" y2="154" stroke="#2B3340" stroke-width="1"/>
+
+  <text x="8" y="177" class="mono" font-size="11" fill="#6E7681">BS IT, UAF (2023–2027)  ·  Stanford Code in Place ×2  ·  Open to Remote Roles</text>
+
+  <!-- Right Optical Reticle & Meridian Compass -->
+  <g>
+    <!-- Cardinal Hairlines -->
+    <line x1="676.0" y1="107.0" x2="844.0" y2="107.0" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="760.0" y1="23.0" x2="760.0" y2="191.0" stroke="#2B3340" stroke-width="0.8"/>
+
+    <!-- Concentric Rings -->
+    <circle cx="760.0" cy="107.0" r="78.0" fill="none" stroke="#2B3340" stroke-width="1"/>
+    <circle cx="760.0" cy="107.0" r="58.0" fill="none" stroke="#6E7681" stroke-width="0.85" stroke-dasharray="2 4"/>
+    <circle cx="760.0" cy="107.0" r="35.0" fill="none" stroke="#2B3340" stroke-width="0.85"/>
+
+    <!-- Radial Degree Ticks -->
+    <line x1="838.00" y1="107.00" x2="828.50" y2="107.00" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="836.82" y1="120.54" x2="831.40" y2="119.59" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="833.30" y1="133.68" x2="828.13" y2="131.80" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="827.55" y1="146.00" x2="819.32" y2="141.25" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="819.75" y1="157.14" x2="815.54" y2="153.60" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="810.14" y1="166.75" x2="806.60" y2="162.54" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="799.00" y1="174.55" x2="794.25" y2="166.32" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="786.68" y1="180.30" x2="784.80" y2="175.13" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="773.54" y1="183.82" x2="772.59" y2="178.40" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="760.00" y1="185.00" x2="760.00" y2="175.50" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="746.46" y1="183.82" x2="747.41" y2="178.40" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="733.32" y1="180.30" x2="735.20" y2="175.13" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="721.00" y1="174.55" x2="725.75" y2="166.32" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="709.86" y1="166.75" x2="713.40" y2="162.54" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="700.25" y1="157.14" x2="704.46" y2="153.60" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="692.45" y1="146.00" x2="700.68" y2="141.25" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="686.70" y1="133.68" x2="691.87" y2="131.80" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="683.18" y1="120.54" x2="688.60" y2="119.59" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="682.00" y1="107.00" x2="691.50" y2="107.00" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="683.18" y1="93.46" x2="688.60" y2="94.41" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="686.70" y1="80.32" x2="691.87" y2="82.20" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="692.45" y1="68.00" x2="700.68" y2="72.75" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="700.25" y1="56.86" x2="704.46" y2="60.40" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="709.86" y1="47.25" x2="713.40" y2="51.46" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="721.00" y1="39.45" x2="725.75" y2="47.68" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="733.32" y1="33.70" x2="735.20" y2="38.87" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="746.46" y1="30.18" x2="747.41" y2="35.60" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="760.00" y1="29.00" x2="760.00" y2="38.50" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="773.54" y1="30.18" x2="772.59" y2="35.60" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="786.68" y1="33.70" x2="784.80" y2="38.87" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="799.00" y1="39.45" x2="794.25" y2="47.68" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="810.14" y1="47.25" x2="806.60" y2="51.46" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="819.75" y1="56.86" x2="815.54" y2="60.40" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="827.55" y1="68.00" x2="819.32" y2="72.75" stroke="#6E7681" stroke-width="1.1"/>
+    <line x1="833.30" y1="80.32" x2="828.13" y2="82.20" stroke="#2B3340" stroke-width="0.8"/>
+    <line x1="836.82" y1="93.46" x2="831.40" y2="94.41" stroke="#2B3340" stroke-width="0.8"/>
+
+    <!-- 31.45 deg Latitude Meridian -->
+    <line x1="686.63" y1="151.87" x2="833.37" y2="62.13" stroke="#D4A359" stroke-width="1.15"/>
+    <circle cx="686.63" cy="151.87" r="2.2" fill="#D4A359"/>
+    <circle cx="833.37" cy="62.13" r="2.2" fill="#D4A359"/>
+
+    <!-- Center Vision Reticle -->
+    <path d="M 746.0 100.0 L 746.0 93.0 L 753.0 93.0 M 767.0 93.0 L 774.0 93.0 L 774.0 100.0 M 746.0 114.0 L 746.0 121.0 L 753.0 121.0 M 767.0 121.0 L 774.0 121.0 L 774.0 114.0" fill="none" stroke="#4C9AFF" stroke-width="1.6" stroke-linecap="square"/>
+    <circle cx="760.0" cy="107.0" r="2.5" fill="#4C9AFF"/>
+
+    <!-- Cardinal Labels -->
+    <text x="760.0" y="21.0" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6E7681">N</text>
+    <text x="760.0" y="200.0" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6E7681">S</text>
+    <text x="670.0" y="110.0" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6E7681">W</text>
+    <text x="850.0" y="110.0" text-anchor="middle" class="mono" font-size="8.5" font-weight="600" fill="#6E7681">E</text>
+
+    <!-- Corner Coordinate Readout -->
+    <text x="892" y="182" text-anchor="end" class="mono" font-size="9" fill="#6E7681">31°27&apos;N</text>
+    <text x="892" y="194" text-anchor="end" class="mono" font-size="9" fill="#6E7681">73°08&apos;E</text>
+  </g>
+</svg>

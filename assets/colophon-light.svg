@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img">
+  <style>
+    .serif { font-family: Georgia, 'Iowan Old Style', 'Times New Roman', serif; }
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <line x1="0" y1="14" x2="432" y2="14" stroke="#D0D7DE" stroke-width="1"/>
+  <line x1="468" y1="14" x2="900" y2="14" stroke="#D0D7DE" stroke-width="1"/>
+
+  <!-- Center Reticle Emblem -->
+  <circle cx="450" cy="14" r="8.5" fill="none" stroke="#6E7781" stroke-width="1"/>
+  <path d="M 438 14 L 445 14 M 455 14 L 462 14 M 450 2 L 450 9 M 450 19 L 450 26" stroke="#6E7781" stroke-width="0.9"/>
+  <circle cx="450" cy="14" r="2" fill="#9A6700"/>
+
+  <text x="450" y="45" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.2" fill="#6E7781">ABDULLAH SAJID  ·  FAISALABAD, PAKISTAN  ·  31.4504° N, 73.1350° E</text>
+</svg>
